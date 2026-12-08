@@ -30,6 +30,12 @@ This extension automatically contributes the following default settings when edi
 * **Overtype Mode Limitations**: While the extension supports standard overtype mode (`Insert` key), it currently cannot *force* the editor into overtype mode upon file opening due to VS Code API limitations. It is recommended to press `Insert` to switch to overtype mode when drawing. The cursor will change to a block (`█`) when active.
 * IME (Input Method Editor) interactions are handled gracefully by delegating text input entirely to VS Code, but this means real-time box realignment during typing is not supported. Use the `Align Box` command after typing.
 
+## Dependency maintenance
+
+Dependabot checks npm dependencies and GitHub Actions weekly. Regular npm version updates exclude major releases; security updates may still require a major update and should be reviewed separately. Enable the dependency graph, Dependabot alerts, and Dependabot security updates in the repository's security settings to receive vulnerability alerts and security-fix pull requests. Dependabot configuration alone does not enable these settings.
+
+Pull requests run install, compilation, unit tests, and VSIX packaging on Windows and Linux. The current tests do not launch VS Code or cover its GUI; extension-host integration tests would require a VS Code test harness and a display server on Linux. Review dependency updates and their CI results before merging; nothing merges automatically.
+
 ## Release Notes
 
 ### 0.0.1
